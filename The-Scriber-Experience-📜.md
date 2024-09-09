@@ -1,3 +1,4 @@
-Welcome to the sofiascriber wiki!
+My Links
 
-$y=mx+b$
+- [https://eigenscribe.pyscriptapps.com/eigenscribe/latest/](https://eigenscribe.pyscriptapps.com/eigenscribe/latest/) 🐍📜 
+- [https://gitlab.com/lshriver](https://gitlab.com/lshriver) 🦊🧪 
